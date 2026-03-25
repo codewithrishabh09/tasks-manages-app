@@ -1,0 +1,93 @@
+.task-form {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.form-title {
+    margin-bottom: 1.25rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.priority-group {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.priority-group label {
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.priority-options {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.priority-radio {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    border: 1px solid var(--input-border);
+    background: var(--input-bg);
+    transition: all 0.2s ease;
+}
+
+.priority-radio input {
+    display: none;
+}
+
+.priority-radio.high.selected {
+    background: var(--priority-high-bg);
+    color: var(--priority-high);
+    border-color: var(--priority-high);
+}
+
+.priority-radio.medium.selected {
+    background: var(--priority-medium-bg);
+    color: var(--priority-medium);
+    border-color: var(--priority-medium);
+}
+
+.priority-radio.low.selected {
+    background: var(--priority-low-bg);
+    color: var(--priority-low);
+    border-color: var(--priority-low);
+}
+
+.submit-btn {
+    gap: 0.5rem;
+    padding: 0.6rem 1.2rem;
+}
+
+.submit-btn .mr-2 {
+    margin-right: 0.2rem;
+}
+
+.submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
